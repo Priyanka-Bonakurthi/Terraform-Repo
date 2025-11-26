@@ -1,1 +1,7 @@
+IAC (Infrastructure as Code Tools) - which is process of managing and provising IT Infrastructure using code Instead of Manual Process.
+Below mentioned are the cloud Native tools and cannot be integrated with other CLouds
+CloudFormation - AWS
+ARM (Azure Resource Manager) Templates - Azure
+Google cloud Deployment Manager - GCP
 
+Terraform is a IAC Tool which is cloud Independent and opensource and it uses declaritve language (HCL) to define infrastructure resources and their desired state.
